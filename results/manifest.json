@@ -1,0 +1,100 @@
+{
+  "archive_members": 11248,
+  "archives_preserve_original_file_bytes": true,
+  "files": {
+    "archives/final-process-records.tar.gz": {
+      "bytes": 21610337,
+      "sha256": "0c1a9424244af1d65b86fb496894d1b12cb2c1f1d94964e33551bdd4fa61ddba"
+    },
+    "archives/profiling-traces.tar.gz": {
+      "bytes": 17018287,
+      "sha256": "de7e7e8e410a556177898ef1d40ddd98b80bbb6216ce0c7c92f6d4a584e4be9e"
+    },
+    "archives/study-records.tar.gz": {
+      "bytes": 3967578,
+      "sha256": "aed6e73b3d48506878d6c9fe23d8192b927700c1ebac8b969484e86fcb9c3029"
+    },
+    "archives/training-records.tar.gz": {
+      "bytes": 546881,
+      "sha256": "944875cc7d07c496a9d59e7c68a16a952a8f77721c8096a7f9874eddfb257461"
+    },
+    "metadata/archive_members.json": {
+      "bytes": 2867476,
+      "sha256": "d94c6881338cc4ed936efc5e44a9ca41d1264ba86b760bb3cf9edbc2a878a032"
+    },
+    "metadata/frozen_primary_budgets.json": {
+      "bytes": 254,
+      "sha256": "53231db6f5f587566f87497997b083d655ab4281537f9ed5b4acb99a8a875247"
+    },
+    "metadata/studies.json": {
+      "bytes": 3692,
+      "sha256": "f8e0fd9867ca10b3227bd8235388d3b6bc97e152a7fbeeb789483d6f3e574211"
+    },
+    "raw/final_processes.csv": {
+      "bytes": 315638,
+      "sha256": "28aca4e577ac95efe37de14792ed28f93a0d613e7cdc0c4eb383755e066ed954"
+    },
+    "raw/isolated_transfers_matched.csv": {
+      "bytes": 61161,
+      "sha256": "89ca73be864f04a0fad58198c8aeaecc2bc2bc4d1bde490b12182536cc933d3b"
+    },
+    "raw/isolated_transfers_paper_pilot.csv": {
+      "bytes": 61159,
+      "sha256": "ea50397692877b758bb3c7426de5330a6ba83826aeba060cd15efd152183d9b8"
+    },
+    "raw/quality.csv": {
+      "bytes": 1782,
+      "sha256": "88504155df0e8748c6a51165ae667c2831a0c93406bb6f9d0a24bf5c1ff60422"
+    },
+    "raw/selected_cells.csv": {
+      "bytes": 64588,
+      "sha256": "2989a6819afd786a4986237e4a3cab243402ab6d2dd8555b662c5871bdbfbf9a"
+    },
+    "raw/selected_policy_diagnostics.csv": {
+      "bytes": 2581,
+      "sha256": "b52e81c5cfbc155f7d43c00438e969a3cc13e55c58f211f6285ff84cc73b03a2"
+    },
+    "raw/single_block_observations.csv": {
+      "bytes": 1286,
+      "sha256": "d08457932f3b54e54767a1473aeff576b32d33881bb7fa900d71cd1954fefa8e"
+    },
+    "raw/update_metrics.csv": {
+      "bytes": 3321550,
+      "sha256": "9b116b0d683a21fc4bc628c69a872eec6ab3a33e11f684e8a12628eb17f17f61"
+    },
+    "archives/extended-records.tar.gz": {
+      "bytes": 8561899,
+      "sha256": "9acbf657a36f61cffe5c8aa86a961b8b5aad4500bd9d285efdfeb6962d38aa86"
+    },
+    "raw/extended_processes.csv": {
+      "bytes": 373580,
+      "sha256": "65e1b39ac2439a07c7a5fb821b6ab9108d11a735ea224e5d564cf576aa1b6fe0"
+    },
+    "raw/rerun_seq512.csv": {
+      "bytes": 37205,
+      "sha256": "2a9587c47a1adfcf2a6b05c33d66641b45eadcc6b103b5c8570a2415dbbe76a3"
+    }
+  },
+  "omissions": [
+    "model and optimizer checkpoints",
+    "downloaded dataset examples and model weights",
+    "per-copy activation event logs for every final timing process",
+    "all other intermediate profiler windows"
+  ],
+  "process_count": 600,
+  "processes_per_study": {
+    "controls": 110,
+    "layouts": 40,
+    "primary_seq1024": 95,
+    "primary_seq2048": 65,
+    "primary_seq512": 100,
+    "reproduction": 20,
+    "retained_controls": 115,
+    "secondary": 55
+  },
+  "repository": "https://github.com/Wahid9383/lora-budget-planner",
+  "schema_version": 1,
+  "selected_cell_rows": 181,
+  "update_metric_rows": 36000,
+  "extended_process_rows": 1226
+}

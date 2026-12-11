@@ -1,0 +1,39 @@
+schema_version: 1
+seed: 42
+cache_root: cache
+model:
+  id: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+  revision: fe8a4ea1ffedaf415f4da2f062534de366a451e6
+  precision: fp16
+  attention_backend: eager
+  rank: 16
+  alpha: 32
+  dropout: 0.0
+  targets:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+data:
+  id: openai/gsm8k
+  revision: 740312add88f781978c0658806c59bc2815b9866
+  subset: main
+  validation_examples: 500
+  sequence_length: 2048
+train:
+  microbatch: 1
+  accumulation: 4
+  learning_rate: 0.0002
+  betas:
+  - 0.9
+  - 0.999
+  epsilon: 1.0e-08
+  weight_decay: 0.01
+  gradient_clip: 1.0
+  budget_total_bytes: 30064771072
+  external_allowance_bytes: 721420288
+  host_limit_bytes: 51539607552
+  pinned_pool_limit_bytes: 4294967296

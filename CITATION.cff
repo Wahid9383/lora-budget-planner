@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using the code or data."
+type: software
+title: "Keep, Recompute, or Offload? Budget-Faithful Activation Placement for Single-GPU LoRA Fine-Tuning"
+authors:
+  - family-names: Wahid
+    given-names: Abdul
+repository-code: "https://github.com/Wahid9383/lora-budget-planner"
+url: "https://github.com/Wahid9383/lora-budget-planner"
+version: 0.1.0
+date-released: 2026-12-08
+abstract: "Planner, runtime, measurements and scripts for activation placement under a memory budget in single-GPU LoRA fine-tuning."

@@ -1,0 +1,16 @@
+{
+  "budgets": {
+    "loose": {
+      "budget_total_bytes": 5402263552,
+      "q": 0.8
+    },
+    "middle": {
+      "budget_total_bytes": 4731174912,
+      "q": 0.5
+    },
+    "tight": {
+      "budget_total_bytes": 4076863488,
+      "q": 0.2
+    }
+  }
+}

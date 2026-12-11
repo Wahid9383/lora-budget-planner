@@ -1,0 +1,11 @@
+# Preserve evidence checksums across checkouts and operating systems.
+results/** -text
+reports/** -text
+*.gz -text
+*.png -text
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.py text eol=lf
+*.sh text eol=lf
+*.sbatch text eol=lf
+Makefile text eol=lf

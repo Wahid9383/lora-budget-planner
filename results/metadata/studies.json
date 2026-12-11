@@ -1,0 +1,73 @@
+{
+  "evidence_date": "2026-12-01",
+  "published_on": "2026-12-08",
+  "sampling_unit": "fresh process within one study, budget, policy/layout and repetition block",
+  "schema_version": 1,
+  "studies": [
+    {
+      "final_runs_source": "artifacts/benchmarks/wp06_10730781/benchmark/final_runs.json",
+      "physical_final_processes": 100,
+      "result_source": "artifacts/benchmarks/wp06_10730781/benchmark/G06.json",
+      "retained_stopped_cohort": false,
+      "scope": "seq512 microbatch1 accumulation4 eager blocking fixed-layout comparison only",
+      "study": "primary_seq512"
+    },
+    {
+      "final_runs_source": "artifacts/workloads/seq1024_10833421/benchmark/final_runs.json",
+      "physical_final_processes": 95,
+      "result_source": "artifacts/workloads/seq1024_10833421/benchmark/G06.json",
+      "retained_stopped_cohort": false,
+      "scope": "seq1024 microbatch1 accumulation4 eager blocking fixed-layout comparison only",
+      "study": "primary_seq1024"
+    },
+    {
+      "final_runs_source": "artifacts/workloads/seq2048_10833422/benchmark/final_runs.json",
+      "physical_final_processes": 65,
+      "result_source": "artifacts/workloads/seq2048_10833422/benchmark/G06.json",
+      "retained_stopped_cohort": false,
+      "scope": "seq2048 microbatch1 accumulation4 eager blocking fixed-layout comparison only",
+      "study": "primary_seq2048"
+    },
+    {
+      "final_runs_source": "artifacts/secondary_benchmark/run_11220372/final_runs.json",
+      "physical_final_processes": 55,
+      "result_source": "artifacts/secondary_benchmark/run_11220372/G06_secondary.json",
+      "retained_stopped_cohort": false,
+      "scope": "seq512, effective batch8; policy/layout selected from tuning before any final repetition",
+      "study": "secondary"
+    },
+    {
+      "final_runs_source": "artifacts/final_studies/ablations_11393953/final_runs.json",
+      "physical_final_processes": 110,
+      "result_source": "artifacts/final_studies/ablations_11393953/controls_result.json",
+      "retained_stopped_cohort": false,
+      "scope": "seq512 microbatch1 accumulation4; versioned finite-pool controls",
+      "study": "controls"
+    },
+    {
+      "final_runs_source": "artifacts/final_studies/layouts_11393954/final_runs.json",
+      "physical_final_processes": 40,
+      "result_source": "artifacts/final_studies/layouts_11393954/layout_result.json",
+      "retained_stopped_cohort": false,
+      "scope": "same full-checkpoint mask, effective batch8 and ordered tokens; layout throughput, not a J speedup or equal-quality claim",
+      "study": "layouts"
+    },
+    {
+      "final_runs_source": "artifacts/final_studies/reproduction_11393955/source/artifacts/reproduced/final_runs.json",
+      "physical_final_processes": 20,
+      "result_source": "artifacts/final_studies/reproduction_11393955/source/artifacts/reproduced/reproduction_result.json",
+      "retained_stopped_cohort": false,
+      "scope": "automated clean-source replay in the verified pinned environment; fresh placement and measurements; original performance values need not reproduce bit for bit",
+      "study": "reproduction"
+    },
+    {
+      "final_runs_source": "artifacts/final_studies/ablations_11349179/final_runs.json",
+      "physical_final_processes": 115,
+      "result_source": "artifacts/final_studies/ablations_11349179/controls_result.json",
+      "retained_stopped_cohort": true,
+      "scope": "seq512 microbatch1 accumulation4; versioned finite-pool controls",
+      "study": "retained_controls"
+    }
+  ],
+  "warning": "Distinct studies are not pooled. Identical family executions share records. The 115-process stopped cohort has no accepted epoch/setup conclusion."
+}

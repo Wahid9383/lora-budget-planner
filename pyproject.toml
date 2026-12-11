@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-budget-planner"
+version = "0.1.0"
+description = "Measured activation placement for single-GPU LoRA training"
+requires-python = ">=3.10"
+dependencies = [
+  "torch==2.14.1+cu126",
+  "transformers>=4.57,<5",
+  "peft>=0.18,<0.20",
+  "accelerate>=1,<2",
+  "datasets>=4,<5",
+  "huggingface-hub>=0.34,<1",
+  "numpy>=1.26,<3",
+  "psutil>=6,<8",
+  "nvidia-ml-py>=12,<14",
+  "PyYAML>=6,<7",
+  "safetensors>=0.5,<1",
+  "matplotlib>=3.10,<3.11",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "wheel==0.48.0"]
+
+[project.scripts]
+lora-budget = "lora_budget.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

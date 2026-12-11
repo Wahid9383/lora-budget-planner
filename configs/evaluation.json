@@ -1,0 +1,57 @@
+{
+  "datasets": {
+    "Salesforce/wikitext": {
+      "files": [
+        {
+          "blob_id": "6ba58cb2514e5816aa401f841c34a0e3a6b727b4",
+          "lfs_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+          "name": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+          "size": 732610
+        },
+        {
+          "blob_id": "41c5457d2df9e8f98a0629fe0039de49edbba387",
+          "lfs_sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+          "name": "wikitext-2-raw-v1/validation-00000-of-00001.parquet",
+          "size": 657209
+        }
+      ],
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3"
+    },
+    "openai/gsm8k": {
+      "files": [
+        {
+          "blob_id": "861005fb045993f46d198aa797440f4096f9aa17",
+          "lfs_sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+          "name": "main/test-00000-of-00001.parquet",
+          "size": 419088
+        },
+        {
+          "blob_id": "61b47c916c27533feaa3763484ae0ea58f92b056",
+          "lfs_sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+          "name": "main/train-00000-of-00001.parquet",
+          "size": 2306545
+        }
+      ],
+      "revision": "740312add88f781978c0658806c59bc2815b9866"
+    }
+  },
+  "generation": {
+    "batch_size": 8,
+    "context_length": 2048,
+    "max_new_tokens": 512,
+    "prompt_suffix": "\n\nShow your reasoning. End your response with a line of the form #### <number>."
+  },
+  "perplexity": {
+    "context_length": 2048,
+    "stride": 512
+  },
+  "tokenizer_special_ids": {
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "pad_token_id": 2
+  },
+  "expected_examples": {
+    "test": 1319,
+    "validation": 500
+  }
+}

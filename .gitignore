@@ -1,0 +1,15 @@
+.venv/
+.venv-figures/
+.python-runtime/
+cache
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+artifacts
+*.partial
+results/regenerated/
